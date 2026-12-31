@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+launch/timer_launch.py
+my_package/__init__.py
+my_package/timer.py
+my_pakage.egg-info/PKG-INFO
+my_pakage.egg-info/SOURCES.txt
+my_pakage.egg-info/dependency_links.txt
+my_pakage.egg-info/entry_points.txt
+my_pakage.egg-info/requires.txt
+my_pakage.egg-info/top_level.txt
+my_pakage.egg-info/zip-safe
